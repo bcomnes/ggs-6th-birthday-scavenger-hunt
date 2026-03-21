@@ -1,0 +1,50 @@
+{
+  "name": "ggs-6th-birthday-scavenger-hunt",
+  "description": "WIP - nothing to see here",
+  "version": "0.0.0",
+  "author": "Bret Comnes <bcomnes@gmail.com> (https://bret.io)",
+  "bugs": {
+    "url": "https://github.com/bcomnes/ggs-6th-birthday-scavenger-hunt/issues"
+  },
+  "dependencies": {
+    "@domstack/static": "^11.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "@voxpelli/tsconfig": "^16.1.0",
+    "neostandard": "^0.13.0",
+    "npm-run-all2": "^8.0.1",
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "node": ">=20",
+    "npm": ">=10"
+  },
+  "homepage": "https://github.com/bcomnes/ggs-6th-birthday-scavenger-hunt",
+  "keywords": [],
+  "license": "MIT",
+  "type": "module",
+  "module": "index.js",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bcomnes/ggs-6th-birthday-scavenger-hunt.git"
+  },
+  "scripts": {
+    "test": "run-s test:*",
+    "test:neostandard": "eslint .",
+    "test:node-test": "node --test",
+    "test:build": "run-s build",
+    "build": "npm run clean && run-p build:*",
+    "build:tb": "domstack --target ios17",
+    "watch": "npm run clean && run-p watch:*",
+    "watch:tb": "npm run build:tb -- --watch --drafts",
+    "clean": "rm -rf public && mkdir -p public",
+    "start": "npm run watch"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/bcomnes"
+  }
+}
