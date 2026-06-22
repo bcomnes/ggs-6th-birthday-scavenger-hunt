@@ -10,11 +10,11 @@
     "@domstack/static": "^11.0.3"
   },
   "devDependencies": {
-    "@types/node": "^25.0.0",
+    "@types/node": "^26.0.0",
     "@voxpelli/tsconfig": "^16.1.0",
     "neostandard": "^0.13.0",
     "npm-run-all2": "^8.0.1",
-    "typescript": "~5.9.3"
+    "typescript": "~6.0.3"
   },
   "engines": {
     "node": ">=20",
